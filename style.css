@@ -1848,3 +1848,12 @@ button {
     border: none;
   }
 }
+.sp-br {
+  display: none;
+}
+
+@media screen and (max-width: 768px) {
+  .sp-br {
+    display: inline;
+  }
+}

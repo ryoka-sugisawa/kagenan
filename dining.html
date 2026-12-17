@@ -26,20 +26,28 @@
     <script src="script.js" defer></script>
     <script>
       document.addEventListener("DOMContentLoaded", () => {
-        if (!("IntersectionObserver" in window) ||
-            window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
-        const observer = new IntersectionObserver((entries) => {
-          entries.forEach((entry) => {
-            if (entry.isIntersecting) {
-              entry.target.classList.add("is-visible");
-              observer.unobserve(entry.target);
-            }
+        if (
+          !("IntersectionObserver" in window) ||
+          window.matchMedia("(prefers-reduced-motion: reduce)").matches
+        )
+          return;
+        const observer = new IntersectionObserver(
+          (entries) => {
+            entries.forEach((entry) => {
+              if (entry.isIntersecting) {
+                entry.target.classList.add("is-visible");
+                observer.unobserve(entry.target);
+              }
+            });
+          },
+          { threshold: 0.1 }
+        );
+        document
+          .querySelectorAll(".dining-picture, .dining-text, .menu-course")
+          .forEach((element) => {
+            element.classList.add("fade-in");
+            observer.observe(element);
           });
-        }, { threshold: 0.1 });
-        document.querySelectorAll(".dining-picture, .dining-text, .menu-course").forEach((element) => {
-          element.classList.add("fade-in");
-          observer.observe(element);
-        });
       });
     </script>
   </head>
@@ -83,15 +91,27 @@
       <!-- HERO -->
       <section class="hero dining-hero">
         <div class="hero-slider">
-          <img src="images/dining_hero.jpg" class="hero-slide active" alt="季節の会席料理" />
-          <img src="images/dining_beef.jpg" class="hero-slide dining-hero-detail" alt="趣のある器に盛り付けた料理" />
+          <img
+            src="images/dining_hero.jpg"
+            class="hero-slide active"
+            alt="季節の会席料理"
+          />
+          <img
+            src="images/dining_beef.jpg"
+            class="hero-slide dining-hero-detail"
+            alt="趣のある器に盛り付けた料理"
+          />
         </div>
         <div class="hero-content">
           <p class="hero-subtitle">DINING</p>
           <h1>お料理</h1>
         </div>
         <div class="hero-dots">
-          <button class="hero-dot active" type="button" aria-label="写真1"></button>
+          <button
+            class="hero-dot active"
+            type="button"
+            aria-label="写真1"
+          ></button>
           <button class="hero-dot" type="button" aria-label="写真2"></button>
         </div>
         <a href="#dining-concept" class="scroll-guide">SCROLL</a>
@@ -125,13 +145,21 @@
         <div class="container">
           <div class="dining-feature">
             <div class="dining-picture">
-              <img src="images/dining_hero.jpg" alt="季節の会席料理のイメージ" loading="lazy" />
+              <img
+                src="images/dining_hero.jpg"
+                alt="季節の会席料理のイメージ"
+                loading="lazy"
+              />
             </div>
             <div class="dining-text">
               <p class="section-label">KAISEKI</p>
               <h2>季節を映す、会席料理。</h2>
-              <p>前菜から甘味まで、旬の食材が織りなす一皿一皿。大切な人と、四季折々の味わいをゆっくりとお楽しみください。</p>
-              <a href="#menu" class="btn-outline">お品書きを見る <span>↓</span></a>
+              <p>
+                前菜から甘味まで、旬の食材が織りなす一皿一皿。大切な人と、四季折々の味わいをゆっくりとお楽しみください。
+              </p>
+              <a href="#menu" class="btn-outline"
+                >お品書きを見る <span>↓</span></a
+              >
             </div>
           </div>
         </div>
@@ -148,51 +176,79 @@
           <div class="menu-grid">
             <article class="menu-course">
               <div class="menu-photo">
-                <img src="images/dining_appetizer.jpg" alt="季節の八寸・山菜の小鉢" loading="lazy" />
+                <img
+                  src="images/dining_appetizer.jpg"
+                  alt="季節の八寸・山菜の小鉢"
+                  loading="lazy"
+                />
               </div>
               <div class="menu-course-info">
                 <p class="menu-course-label">01 — APPETIZER</p>
                 <p class="menu-category">前菜</p>
                 <h3>季節の八寸・山菜の小鉢</h3>
-                <p>山の恵みを少しずつ。季節の彩りを盛り合わせた、旅の始まりを飾る一皿。</p>
+                <p>
+                  山の恵みを少しずつ。季節の彩りを盛り合わせた、旅の始まりを飾る一皿。
+                </p>
               </div>
             </article>
             <article class="menu-course">
               <div class="menu-photo">
-                <img src="images/dining_sashimi.jpg" alt="鮮魚のお造り三種盛り" loading="lazy" />
+                <img
+                  src="images/dining_sashimi.jpg"
+                  alt="鮮魚のお造り三種盛り"
+                  loading="lazy"
+                />
               </div>
               <div class="menu-course-info">
                 <p class="menu-course-label">02 — SASHIMI</p>
                 <p class="menu-category">お造り</p>
                 <h3>鮮魚のお造り三種盛り</h3>
-                <p>鮮魚を丁寧に仕立て、素材そのものの味わいをお楽しみいただきます。</p>
+                <p>
+                  鮮魚を丁寧に仕立て、素材そのものの味わいをお楽しみいただきます。
+                </p>
               </div>
             </article>
             <article class="menu-course">
               <div class="menu-photo">
-                <img src="images/dining_grilled.jpg" alt="山女魚の塩焼き" loading="lazy" />
+                <img
+                  src="images/dining_grilled.jpg"
+                  alt="山女魚の塩焼き"
+                  loading="lazy"
+                />
               </div>
               <div class="menu-course-info">
                 <p class="menu-course-label">03 — GRILLED FISH</p>
                 <p class="menu-category">焼き物</p>
                 <h3>山女魚の塩焼き</h3>
-                <p>香ばしく焼き上げた山女魚。ふっくらとした身と、素朴な風味をお楽しみください。</p>
+                <p>
+                  香ばしく焼き上げた山女魚。ふっくらとした身と、素朴な風味をお楽しみください。
+                </p>
               </div>
             </article>
             <article class="menu-course">
               <div class="menu-photo">
-                <img src="images/dining_beef.jpg" alt="熊本県産あか牛のステーキ" loading="lazy" />
+                <img
+                  src="images/dining_beef.jpg"
+                  alt="熊本県産あか牛のステーキ"
+                  loading="lazy"
+                />
               </div>
               <div class="menu-course-info">
                 <p class="menu-course-label">04 — MAIN COURSE</p>
                 <p class="menu-category">主菜</p>
                 <h3>熊本県産あか牛のステーキ</h3>
-                <p>赤身の旨みを引き立てる焼き加減。季節の野菜を添え、阿蘇の味わいを一皿に。</p>
+                <p>
+                  赤身の旨みを引き立てる焼き加減。季節の野菜を添え、阿蘇の味わいを一皿に。
+                </p>
               </div>
             </article>
             <article class="menu-course">
               <div class="menu-photo">
-                <img src="images/dining_rice.jpg" alt="季節の炊き込みご飯" loading="lazy" />
+                <img
+                  src="images/dining_rice.jpg"
+                  alt="季節の炊き込みご飯"
+                  loading="lazy"
+                />
               </div>
               <div class="menu-course-info">
                 <p class="menu-course-label">05 — RICE & SOUP</p>
@@ -203,7 +259,11 @@
             </article>
             <article class="menu-course">
               <div class="menu-photo">
-                <img src="images/dining_dessert.jpg" alt="季節の和菓子とお抹茶" loading="lazy" />
+                <img
+                  src="images/dining_dessert.jpg"
+                  alt="季節の和菓子とお抹茶"
+                  loading="lazy"
+                />
               </div>
               <div class="menu-course-info">
                 <p class="menu-course-label">06 — DESSERT</p>
@@ -213,7 +273,9 @@
               </div>
             </article>
           </div>
-          <p class="menu-notice">※掲載のお品書き・写真は模擬制作のイメージです。料理内容は季節や仕入れ状況により変更となる想定です。</p>
+          <p class="menu-notice">
+            ※掲載のお品書き・写真は模擬制作のイメージです。料理内容は季節や仕入れ状況により変更となる想定です。
+          </p>
         </div>
       </section>
 
@@ -222,9 +284,13 @@
         <div class="container">
           <div class="section-heading">
             <p class="section-label">DINING EXPERIENCE</p>
-            <h2>大切な人と、心満たされる食卓。</h2>
-            <p class="dining-intro-copy">旅の思い出に残る、ゆったりとした時間。<br />花玄庵で、季節の美味をお楽しみください。</p>
-            <a href="reservation.html" class="btn-outline">ご宿泊予約 <span>→</span></a>
+            <h2>大切な人と、<br class="sp-br" />心満たされる食卓。</h2>
+            <p class="dining-intro-copy">
+              旅の思い出に残る、ゆったりとした時間。<br />花玄庵で、季節の美味をお楽しみください。
+            </p>
+            <a href="reservation.html" class="btn-outline"
+              >ご宿泊予約 <span>→</span></a
+            >
           </div>
         </div>
       </section>
