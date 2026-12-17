@@ -1,0 +1,333 @@
+<!DOCTYPE html>
+<html lang="ja">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="黒川温泉 花玄庵。自然に溶け込む露天風呂、静寂の内湯、離れ客室の専用露天風呂。"
+    />
+
+    <title>温泉 | 花玄庵 KAGENAN</title>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600&family=Noto+Serif+JP:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="style.css" />
+    <link rel="stylesheet" href="onsen.css" />
+
+    <!-- JavaScript -->
+    <script src="script.js" defer></script>
+    <script>
+      document.addEventListener("DOMContentLoaded", () => {
+        if (!("IntersectionObserver" in window) ||
+            window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
+        const observer = new IntersectionObserver((entries) => {
+          entries.forEach((entry) => {
+            if (entry.isIntersecting) {
+              entry.target.classList.add("is-visible");
+              observer.unobserve(entry.target);
+            }
+          });
+        }, { threshold: 0.1 });
+        document.querySelectorAll(".bath-gallery, .bath-photo, .bath-copy, .bath-private-copy").forEach((element) => {
+          element.classList.add("fade-in");
+          observer.observe(element);
+        });
+      });
+    </script>
+  </head>
+
+  <body class="onsen-page">
+    <!-- HEADER -->
+    <header class="site-header">
+      <a href="index.html" class="header-logo">
+        <img src="images/kagenan_logo_white.png" alt="花玄庵" />
+      </a>
+
+      <nav class="global-nav" id="global-nav">
+        <ul>
+          <li><a href="index.html">トップ</a></li>
+          <li><a href="rooms.html">お部屋</a></li>
+          <li><a href="onsen.html" aria-current="page">温泉</a></li>
+          <li><a href="dining.html">お料理</a></li>
+          <li><a href="reservation.html">アクセス</a></li>
+        </ul>
+      </nav>
+
+      <a href="reservation.html" class="header-reservation">
+        ご宿泊予約
+        <span>RESERVATION</span>
+      </a>
+
+      <button
+        class="hamburger"
+        type="button"
+        aria-label="メニューを開く"
+        aria-expanded="false"
+        aria-controls="global-nav"
+      >
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </header>
+
+    <main>
+      <!-- HERO -->
+      <section class="hero onsen-hero">
+        <div class="hero-slider">
+          <img
+            src="images/onsen_hero01.jpg"
+            class="hero-slide active"
+            alt="自然に囲まれた露天風呂"
+          />
+          <img
+            src="images/onsen_indoor_main.jpg"
+            class="hero-slide"
+            alt="木の温もりを感じる内湯"
+          />
+          <img
+            src="images/onsen_private_main.jpg"
+            class="hero-slide"
+            alt="離れ客室の専用露天風呂"
+          />
+        </div>
+
+        <div class="hero-content">
+          <p class="hero-subtitle">ONSEN</p>
+          <h1>温泉</h1>
+        </div>
+
+        <div class="hero-dots">
+          <button class="hero-dot active" aria-label="写真1"></button>
+          <button class="hero-dot" aria-label="写真2"></button>
+          <button class="hero-dot" aria-label="写真3"></button>
+        </div>
+
+        <a href="#onsen-concept" class="scroll-guide">SCROLL</a>
+      </section>
+
+      <!-- パンくずリスト -->
+      <nav class="breadcrumb" aria-label="パンくずリスト">
+        <a href="index.html">TOP</a>
+        <span>/</span>
+        <span aria-current="page">温泉</span>
+      </nav>
+
+      <!-- CONCEPT -->
+      <section class="onsen-concept bath-section" id="onsen-concept">
+        <div class="container">
+          <div class="section-heading">
+            <p class="section-label">CONCEPT</p>
+            <h2>自然に溶け込む、湯のひととき。</h2>
+            <p class="bath-intro-copy">
+              木々のざわめき、川のせせらぎ。<br />
+              四季折々の自然に包まれながら、<br />
+              心と身体を、ゆっくりと解きほぐす。<br />
+              日常を離れた安らぎの時間を。
+            </p>
+          </div>
+          <div class="bath-concept-gallery bath-gallery">
+            <img src="images/onsen_concept01.jpg" alt="森の緑と湯けむり" loading="lazy" />
+            <img src="images/onsen_concept02.jpg" alt="自然を望む寛ぎの空間" loading="lazy" />
+            <img src="images/onsen_concept03.jpg" alt="木の温もりを感じる館内" loading="lazy" />
+          </div>
+        </div>
+      </section>
+
+      <!-- OPEN AIR BATH -->
+      <section class="bath-section bath-open" id="open-air">
+        <div class="container">
+          <div class="section-heading">
+            <p class="section-label">01 — OPEN AIR BATH</p>
+            <h2>森に抱かれる露天風呂</h2>
+          </div>
+          <div class="bath-open-main bath-photo">
+            <img src="images/onsen_open_main.jpg" alt="森と渓流に囲まれた露天風呂" loading="lazy" />
+          </div>
+          <div class="bath-open-detail">
+            <div class="bath-copy">
+              <h3>四季を感じる、開放的な湯浴み。</h3>
+              <p>
+                豊かな緑と澄んだ空気に包まれる露天風呂。<br />
+                季節ごとに表情を変える風景を眺めながら、
+                日頃の疲れを癒すひとときをお過ごしください。
+              </p>
+            </div>
+            <div class="bath-photo">
+              <img src="images/onsen_open_sub01.jpg" alt="露天風呂の木桶と湯けむり" loading="lazy" />
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- INDOOR BATH -->
+      <section class="bath-section bath-indoor" id="indoor">
+        <div class="container">
+          <div class="bath-indoor-main">
+            <div class="bath-photo">
+              <img src="images/onsen_indoor_main.jpg" alt="緑を望む木造りの内湯" loading="lazy" />
+            </div>
+            <div class="bath-copy">
+              <p class="section-label">02 — INDOOR BATH</p>
+              <h2>静寂に包まれる内湯</h2>
+              <p>
+                木の温もりと、穏やかな時間。<br />
+                柔らかな灯りに包まれ、<br />
+                落ち着きのある空間で<br />
+                ゆっくりと湯に浸かり、<br />
+                心と身体を癒すひとときを。
+              </p>
+            </div>
+          </div>
+          <div class="bath-indoor-gallery bath-gallery">
+            <img src="images/onsen_indoor_sub01.jpg" alt="緑を眺めながら入る内湯" loading="lazy" />
+            <img src="images/onsen_indoor_sub02.jpg" alt="内湯の洗い場と柔らかな灯り" loading="lazy" />
+          </div>
+        </div>
+      </section>
+
+      <!-- PRIVATE BATH -->
+      <section class="bath-section bath-private" id="private-bath">
+        <div class="container">
+          <div class="section-heading">
+            <p class="section-label">03 — PRIVATE BATH</p>
+            <h2>大切な人と、贅沢な湯の時間。</h2>
+          </div>
+          <div class="bath-private-photo bath-photo">
+            <img src="images/onsen_private_main.jpg" alt="離れ客室 月の専用露天風呂" loading="lazy" />
+          </div>
+          <div class="bath-private-copy">
+            <h3>離れ客室「月」の専用露天風呂</h3>
+            <p>
+              誰にも邪魔されない、プライベートな空間。<br />
+              大切な人と、心ゆくまで湯を楽しむ。<br />
+              自分たちだけの贅沢なひとときをお過ごしください。
+            </p>
+            <a href="rooms.html#tsuki" class="btn-outline">
+              離れ客室「月」を詳しく見る <span>→</span>
+            </a>
+          </div>
+        </div>
+      </section>
+
+      <!-- INSTAGRAM -->
+      <section class="instagram" id="instagram">
+        <div class="container">
+          <div class="instagram-heading">
+            <img src="images/insta_icon.png" alt="" class="instagram-icon" />
+
+            <h2>Instagram</h2>
+            <p>花玄庵から、四季のひとこまを。</p>
+          </div>
+
+          <div class="instagram-list">
+            <img src="images/top_insta1.png" alt="季節のお料理" />
+            <img src="images/top_insta2.png" alt="紅葉に包まれた庭園" />
+            <img src="images/top_insta3.png" alt="花玄庵の館内" />
+            <img src="images/top_insta4.png" alt="自然を眺めながらのひととき" />
+          </div>
+
+          <p class="instagram-account">@kagenan_onsen</p>
+
+          <div class="section-button">
+            <a
+              href="https://www.instagram.com/"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="btn-outline instagram-button"
+            >
+              <img src="images/insta_icon.png" alt="" />
+
+              公式Instagramを見る
+
+              <span>→</span>
+            </a>
+          </div>
+        </div>
+      </section>
+
+      <!-- RESERVATION -->
+      <section class="reservation" id="reservation">
+        <div class="reservation-image">
+          <img src="images/reservation.png" alt="夕暮れの花玄庵" />
+        </div>
+
+        <div class="reservation-content">
+          <p class="section-label">RESERVATION</p>
+
+          <h2>心ほどける旅を、花玄庵で。</h2>
+
+          <p class="reservation-copy">
+            大切な人と過ごす、かけがえのないひとときを。
+          </p>
+
+          <a href="reservation.html" class="btn-reservation">
+            <img src="images/calender_icon.png" alt="" />
+
+            空室検索・ご宿泊予約
+
+            <span>→</span>
+          </a>
+
+          <div class="reservation-tel">
+            <p>お電話でのご予約・お問い合わせ</p>
+            <p class="tel-number">TEL 0123-45-6789</p>
+            <p>受付時間 9:00〜18:00</p>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- FOOTER -->
+    <footer class="site-footer">
+      <div class="footer-inner">
+        <div class="footer-info">
+          <a href="index.html" class="footer-logo">
+            <img src="images/kagenan_logo_white.png" alt="花玄庵" />
+          </a>
+
+          <p>
+            〒869-2402<br />
+            熊本県阿蘇郡南小国町<br />
+            TEL 0123-45-6789
+          </p>
+        </div>
+
+        <div class="footer-menu">
+          <nav class="footer-nav">
+            <ul>
+              <li><a href="index.html">トップ</a></li>
+              <li><a href="rooms.html">お部屋</a></li>
+              <li><a href="onsen.html" aria-current="page">温泉</a></li>
+              <li><a href="dining.html">お料理</a></li>
+              <li><a href="reservation.html">アクセス</a></li>
+              <li><a href="index.html#news">花玄庵だより</a></li>
+            </ul>
+          </nav>
+
+          <a
+            href="https://www.instagram.com/"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="footer-instagram"
+          >
+            Instagram
+            <span>→</span>
+          </a>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <small>&copy; 2026 KAGENAN. All Rights Reserved.</small>
+      </div>
+    </footer>
+  </body>
+</html>

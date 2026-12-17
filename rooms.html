@@ -1,0 +1,427 @@
+<!DOCTYPE html>
+<html lang="ja">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="花玄庵の三つのお部屋。旅のかたちに合わせた、心やすらぐ寛ぎの空間。"
+    />
+
+    <title>お部屋 | 花玄庵 KAGENAN</title>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600&family=Noto+Serif+JP:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="style.css" />
+    <link rel="stylesheet" href="rooms.css" />
+
+    <!-- JavaScript -->
+    <script src="script.js" defer></script>
+  </head>
+
+  <body class="rooms-page">
+    <!-- HEADER -->
+    <header class="site-header">
+      <a href="index.html" class="header-logo">
+        <img src="images/kagenan_logo_white.png" alt="花玄庵" />
+      </a>
+
+      <nav class="global-nav" id="global-nav">
+        <ul>
+          <li><a href="index.html">トップ</a></li>
+          <li><a href="rooms.html" aria-current="page">お部屋</a></li>
+          <li><a href="onsen.html">温泉</a></li>
+          <li><a href="dining.html">お料理</a></li>
+          <li><a href="reservation.html">アクセス</a></li>
+        </ul>
+      </nav>
+
+      <a href="reservation.html" class="header-reservation">
+        ご宿泊予約
+        <span>RESERVATION</span>
+      </a>
+
+      <button
+        class="hamburger"
+        type="button"
+        aria-label="メニューを開く"
+        aria-expanded="false"
+        aria-controls="global-nav"
+      >
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </header>
+
+    <main>
+      <!-- HERO -->
+      <section class="hero rooms-hero">
+        <div class="hero-slider">
+          <img
+            src="images/rooms_hero01.jpg"
+            class="hero-slide active"
+            alt="自然を望む花玄庵の客室"
+          />
+          <img
+            src="images/tsuki_main.jpg"
+            class="hero-slide"
+            alt="離れ客室 月"
+          />
+          <img
+            src="images/mori_main.jpg"
+            class="hero-slide"
+            alt="大人数向け客室 森"
+          />
+        </div>
+
+        <div class="hero-content">
+          <p class="hero-subtitle">ROOMS</p>
+          <h1>お部屋</h1>
+        </div>
+
+        <div class="hero-dots">
+          <button class="hero-dot active" aria-label="写真1"></button>
+          <button class="hero-dot" aria-label="写真2"></button>
+          <button class="hero-dot" aria-label="写真3"></button>
+        </div>
+
+        <a href="#room-intro" class="scroll-guide">SCROLL</a>
+      </section>
+
+      <!-- パンくずリスト -->
+      <nav class="breadcrumb" aria-label="パンくずリスト">
+        <a href="index.html">TOP</a>
+        <span>/</span>
+        <span>お部屋</span>
+      </nav>
+
+      <!-- ROOM INTRO -->
+      <section class="room-intro" id="room-intro">
+        <div class="container">
+          <div class="room-intro-heading">
+            <h2>心やすらぐ、寛ぎの空間。</h2>
+
+            <p>
+              木の温もりと、四季のうつろいを感じる客室。<br />
+              旅のかたちに合わせて、三つのお部屋をご用意しました。
+            </p>
+          </div>
+
+          <div class="room-anchor">
+            <a href="#hana">
+              <h3>花 <span>— HANA</span></h3>
+              <p>一般客室</p>
+            </a>
+
+            <a href="#tsuki">
+              <h3>月 <span>— TSUKI</span></h3>
+              <p>離れ客室</p>
+            </a>
+
+            <a href="#mori">
+              <h3>森 <span>— MORI</span></h3>
+              <p>大人数向け客室</p>
+            </a>
+          </div>
+        </div>
+      </section>
+
+      <!-- ROOM INTRO -->
+      <section id="room-intro"></section>
+
+      <!-- HANA -->
+      <section class="room-detail" id="hana">
+        <div class="container">
+          <div class="room-detail-main">
+            <div class="room-detail-image">
+              <img src="images/hana_main.jpg" alt="一般客室 花" />
+            </div>
+
+            <div class="room-detail-content">
+              <p class="section-label">01 — STANDARD</p>
+
+              <h2>花 <span>— HANA</span></h2>
+
+              <p class="room-category">一般客室</p>
+
+              <h3>ふたりで過ごす、穏やかな時間。</h3>
+
+              <p class="room-detail-description">
+                木の温もりと四季折々の景色に包まれる客室。
+                日常の喧騒を離れ、大切な人とゆっくりと
+                心ほどけるひとときをお過ごしください。
+              </p>
+
+              <p class="room-capacity">定員：2名</p>
+
+              <a href="reservation.html" class="btn-outline">
+                このお部屋を予約する
+                <span>→</span>
+              </a>
+            </div>
+          </div>
+
+          <!-- サブ写真 -->
+          <div class="room-gallery">
+            <img src="images/hana_sub01.jpg" alt="花のリビングスペース" />
+            <img src="images/hana_sub02.jpg" alt="窓辺から望む自然" />
+            <img src="images/hana_sub03.jpg" alt="花のベッドルーム" />
+          </div>
+        </div>
+      </section>
+      <!-- TSUKI -->
+      <section class="room-detail room-reverse" id="tsuki">
+        <div class="container">
+          <div class="room-detail-main">
+            <div class="room-detail-image">
+              <img src="images/tsuki_main.jpg" alt="離れ客室 月" />
+            </div>
+
+            <div class="room-detail-content">
+              <p class="section-label">02 — PRIVATE VILLA</p>
+
+              <h2>月 <span>— TSUKI</span></h2>
+
+              <p class="room-category">離れ客室</p>
+
+              <h3>誰にも邪魔されない、贅沢なひととき。</h3>
+
+              <p class="room-detail-description">
+                自然に囲まれた静かな離れの客室。
+                専用露天風呂で四季の移ろいを感じながら、
+                プライベートな時間をお楽しみください。
+              </p>
+
+              <p class="room-capacity">定員：2〜4名</p>
+
+              <a href="reservation.html" class="btn-outline">
+                このお部屋を予約する
+                <span>→</span>
+              </a>
+            </div>
+          </div>
+
+          <!-- サブ写真 -->
+          <div class="room-gallery">
+            <img src="images/tsuki_sub01.jpg" alt="離れ客室のリビング" />
+            <img src="images/tsuki_sub02.jpg" alt="専用露天風呂" />
+            <img src="images/tsuki_sub03.jpg" alt="月のベッドルーム" />
+          </div>
+        </div>
+      </section>
+      <!-- MORI -->
+      <section class="room-detail" id="mori">
+        <div class="container">
+          <div class="room-detail-main">
+            <div class="room-detail-image">
+              <img src="images/mori_main.jpg" alt="大人数向け客室 森" />
+            </div>
+
+            <div class="room-detail-content">
+              <p class="section-label">03 — GROUP SUITE</p>
+
+              <h2>森 <span>— MORI</span></h2>
+
+              <p class="room-category">大人数向け客室</p>
+
+              <h3>大切な人たちと、思い出を重ねる。</h3>
+
+              <p class="room-detail-description">
+                家族や気の合う仲間と過ごす広々とした客室。
+                自然の温もりに包まれながら、語らいと笑顔が
+                あふれる特別なひとときをお過ごしください。
+              </p>
+
+              <p class="room-capacity">定員：最大8名</p>
+
+              <a href="reservation.html" class="btn-outline">
+                このお部屋を予約する
+                <span>→</span>
+              </a>
+            </div>
+          </div>
+
+          <!-- サブ写真 -->
+          <div class="room-gallery">
+            <img src="images/mori_sub01.jpg" alt="森のベッドルーム" />
+            <img src="images/mori_sub02.jpg" alt="広々としたリビング" />
+            <img src="images/mori_sub03.jpg" alt="森の寛ぎスペース" />
+          </div>
+        </div>
+      </section>
+      <!-- STAY -->
+      <section class="stay" id="stay">
+        <div class="container">
+          <div class="section-heading">
+            <p class="section-label">STAY</p>
+            <h2>大切な人と、特別なひととき。</h2>
+            <p>思い思いの過ごし方で、心ほどける旅を。</p>
+          </div>
+
+          <div class="stay-list">
+            <!-- カップル -->
+            <article class="stay-card">
+              <img src="images/top_stay1.png" alt="ふたりで過ごす記念日" />
+
+              <p class="stay-type">01 — ANNIVERSARY</p>
+
+              <h3>ふたりの記念日</h3>
+
+              <p class="stay-description">
+                大切な人と過ごす、特別な一日。<br />
+                ふたりだけの穏やかな時間を。
+              </p>
+            </article>
+
+            <!-- 家族 -->
+            <article class="stay-card">
+              <img src="images/top_stay2.png" alt="家族で過ごすひととき" />
+
+              <p class="stay-type">02 — FAMILY</p>
+
+              <h3>家族との思い出</h3>
+
+              <p class="stay-description">
+                家族で楽しむ、心やすらぐ時間。<br />
+                笑顔あふれる旅の思い出を。
+              </p>
+            </article>
+
+            <!-- 友人 -->
+            <article class="stay-card">
+              <img src="images/top_stay3.png" alt="友人と楽しむ休日" />
+
+              <p class="stay-type">03 — FRIENDS</p>
+
+              <h3>仲間と過ごす休日</h3>
+
+              <p class="stay-description">
+                気の合う仲間と、心ほどける旅へ。<br />
+                語らいながら過ごす贅沢な時間。
+              </p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- INSTAGRAM -->
+      <section class="instagram" id="instagram">
+        <div class="container">
+          <div class="instagram-heading">
+            <img src="images/insta_icon.png" alt="" class="instagram-icon" />
+
+            <h2>Instagram</h2>
+            <p>花玄庵から、四季のひとこまを。</p>
+          </div>
+
+          <div class="instagram-list">
+            <img src="images/top_insta1.png" alt="季節のお料理" />
+            <img src="images/top_insta2.png" alt="紅葉に包まれた庭園" />
+            <img src="images/top_insta3.png" alt="花玄庵の館内" />
+            <img src="images/top_insta4.png" alt="自然を眺めながらのひととき" />
+          </div>
+
+          <p class="instagram-account">@kagenan_onsen</p>
+
+          <div class="section-button">
+            <a
+              href="https://www.instagram.com/"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="btn-outline instagram-button"
+            >
+              <img src="images/insta_icon.png" alt="" />
+
+              公式Instagramを見る
+
+              <span>→</span>
+            </a>
+          </div>
+        </div>
+      </section>
+
+      <!-- RESERVATION -->
+      <section class="reservation" id="reservation">
+        <div class="reservation-image">
+          <img src="images/reservation.png" alt="夕暮れの花玄庵" />
+        </div>
+
+        <div class="reservation-content">
+          <p class="section-label">RESERVATION</p>
+
+          <h2>心ほどける旅を、花玄庵で。</h2>
+
+          <p class="reservation-copy">
+            大切な人と過ごす、かけがえのないひとときを。
+          </p>
+
+          <a href="reservation.html" class="btn-reservation">
+            <img src="images/calender_icon.png" alt="" />
+
+            空室検索・ご宿泊予約
+
+            <span>→</span>
+          </a>
+
+          <div class="reservation-tel">
+            <p>お電話でのご予約・お問い合わせ</p>
+            <p class="tel-number">TEL 0123-45-6789</p>
+            <p>受付時間 9:00〜18:00</p>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- FOOTER -->
+    <footer class="site-footer">
+      <div class="footer-inner">
+        <div class="footer-info">
+          <a href="index.html" class="footer-logo">
+            <img src="images/kagenan_logo_white.png" alt="花玄庵" />
+          </a>
+
+          <p>
+            〒869-2402<br />
+            熊本県阿蘇郡南小国町<br />
+            TEL 0123-45-6789
+          </p>
+        </div>
+
+        <div class="footer-menu">
+          <nav class="footer-nav">
+            <ul>
+              <li><a href="index.html">トップ</a></li>
+              <li><a href="rooms.html">お部屋</a></li>
+              <li><a href="onsen.html">温泉</a></li>
+              <li><a href="dining.html">お料理</a></li>
+              <li><a href="reservation.html">アクセス</a></li>
+              <li><a href="index.html#news">花玄庵だより</a></li>
+            </ul>
+          </nav>
+
+          <a
+            href="https://www.instagram.com/"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="footer-instagram"
+          >
+            Instagram
+            <span>→</span>
+          </a>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <small>&copy; 2026 KAGENAN. All Rights Reserved.</small>
+      </div>
+    </footer>
+  </body>
+</html>

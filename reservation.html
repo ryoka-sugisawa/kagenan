@@ -1,0 +1,330 @@
+<!DOCTYPE html>
+<html lang="ja">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="花玄庵のご宿泊予約・アクセス、お知らせ、よくあるご質問。"
+    />
+
+    <title>ご予約・アクセス | 花玄庵 KAGENAN</title>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600&family=Noto+Serif+JP:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="style.css" />
+    <link rel="stylesheet" href="reservation.css" />
+
+    <!-- JavaScript -->
+    <script src="script.js" defer></script>
+    <script src="reservation.js" defer></script>
+  </head>
+  <body class="booking-page">
+    <!-- HEADER -->
+    <header class="site-header">
+      <a href="index.html" class="header-logo">
+        <img src="images/kagenan_logo_white.png" alt="花玄庵" />
+      </a>
+
+      <nav class="global-nav" id="global-nav">
+        <ul>
+          <li><a href="index.html">トップ</a></li>
+          <li><a href="rooms.html">お部屋</a></li>
+          <li><a href="onsen.html">温泉</a></li>
+          <li><a href="dining.html">お料理</a></li>
+          <li><a href="#access">アクセス</a></li>
+        </ul>
+      </nav>
+
+      <a href="#booking" class="header-reservation">
+        ご宿泊予約
+        <span>RESERVATION</span>
+      </a>
+      <button
+        class="hamburger"
+        type="button"
+        aria-label="メニューを開く"
+        aria-expanded="false"
+        aria-controls="global-nav"
+      >
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </header>
+
+    <main>
+      <section class="hero booking-hero">
+        <div class="hero-slider">
+          <img src="images/reservation.png" alt="夕暮れの花玄庵" class="hero-slide active" />
+          <img src="images/hero01.png" alt="緑に囲まれた花玄庵" class="hero-slide" />
+        </div>
+        <div class="hero-content">
+          <p class="hero-subtitle">RESERVATION &amp; ACCESS</p>
+          <h1>ご予約・アクセス</h1>
+        </div>
+        <div class="hero-dots">
+          <button class="hero-dot active" aria-label="写真1" type="button"></button>
+          <button class="hero-dot" aria-label="写真2" type="button"></button>
+        </div>
+        <a href="#booking" class="scroll-guide">SCROLL</a>
+      </section>
+      <nav class="booking-breadcrumb" aria-label="パンくずリスト">
+        <a href="index.html">TOP</a><span>/</span><span aria-current="page">ご予約・アクセス</span>
+      </nav>
+      <nav class="booking-anchor container" aria-label="ページ内メニュー">
+        <a href="#booking">ご宿泊予約 <span>↓</span></a>
+        <a href="#access">アクセス <span>↓</span></a>
+        <a href="#faq">よくあるご質問 <span>↓</span></a>
+        <a href="#news">花玄庵だより <span>↓</span></a>
+      </nav>
+      <!-- BOOKING -->
+      <section class="booking-section" id="booking">
+        <div class="container">
+          <div class="section-heading">
+            <p class="section-label">RESERVATION</p>
+            <h2>心ほどける旅を、花玄庵で。</h2>
+            <p>ご希望の宿泊日とお部屋をお選びください。</p>
+          </div>
+          <div class="booking-panel">
+            <p class="booking-demo">模擬予約フォームです。実際の空室検索・予約送信は行いません。</p>
+            <form id="booking-form">
+              <div class="booking-fields">
+                <label for="checkin">チェックイン
+                  <input id="checkin" name="checkin" type="date" required />
+                </label>
+                <label for="checkout">チェックアウト
+                  <input id="checkout" name="checkout" type="date" required />
+                </label>
+                <label for="guests">ご宿泊人数
+                  <select id="guests" name="guests" required>
+                    <option value="1">1名</option><option value="2" selected>2名</option><option value="3">3名</option><option value="4">4名</option><option value="5">5名</option><option value="6">6名</option><option value="7">7名</option><option value="8">8名</option>
+                  </select>
+                </label>
+                <label for="room">お部屋
+                  <select id="room" name="room" required>
+                    <option value="hana">花 — HANA（一般客室・最大2名）</option>
+                    <option value="tsuki">月 — TSUKI（離れ客室・2〜4名）</option>
+                    <option value="mori">森 — MORI（大人数向け・最大8名）</option>
+                  </select>
+                </label>
+              </div>
+              <div class="booking-actions">
+                <button class="booking-confirm-button" type="submit">予約内容を確認する <span>→</span></button>
+              </div>
+            </form>
+            <section id="booking-result" class="booking-result" hidden tabindex="-1" aria-live="polite">
+              <h3>ご宿泊条件の確認</h3>
+              <dl>
+                <div><dt>チェックイン</dt><dd id="result-in"></dd></div>
+                <div><dt>チェックアウト</dt><dd id="result-out"></dd></div>
+                <div><dt>ご宿泊人数</dt><dd id="result-guests"></dd></div>
+                <div><dt>お部屋</dt><dd id="result-room"></dd></div>
+                <div><dt>ご宿泊日数</dt><dd id="result-nights"></dd></div>
+              </dl>
+              <p>こちらは確認画面のデモです。予約は確定していません。</p>
+              <button id="booking-edit" type="button" class="booking-edit">入力内容を変更する</button>
+            </section>
+          </div>
+        </div>
+      </section>
+      <!-- ACCESS -->
+      <section class="access booking-access" id="access">
+        <div class="section-heading">
+          <p class="section-label">ACCESS</p>
+          <h2>アクセス</h2>
+          <p>豊かな自然に囲まれた、黒川温泉へ。</p>
+        </div>
+        <div class="access-inner">
+          <div class="access-map">
+            <iframe
+              src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d13373.280940993203!2d131.1403042!3d33.07435875!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x354130ea944142cd%3A0x4a9388f9ba71150!2z44CSODY5LTI0MDIg54aK5pys55yM6Zi_6JiH6YOh5Y2X5bCP5Zu955S65rqA6aGY5a-6IOm7kuW3nea4qeaziQ!5e0!3m2!1sja!2sjp!4v1797474476160!5m2!1sja!2sjp"
+              title="黒川温泉周辺の地図"
+              width="100%"
+              height="450"
+              style="border: 0"
+              allowfullscreen
+              loading="eager"
+              referrerpolicy="strict-origin-when-cross-origin"
+            ></iframe>
+          </div>
+
+          <div class="access-content">
+            <p class="access-label">KUROKAWA ONSEN</p>
+            <h3>花玄庵</h3>
+            <p class="access-address">〒869-2402<br />熊本県阿蘇郡南小国町</p>
+            <p class="booking-location-note">模擬サイトのため、地図は黒川温泉周辺を表示しています。</p>
+            <a href="https://www.google.com/maps/search/?api=1&amp;query=黒川温泉" class="btn-outline" target="_blank" rel="noopener noreferrer">Googleマップで開く <span>↗</span></a>
+          </div>
+        </div>
+        <div class="container booking-transport">
+          <article>
+            <img src="images/car_icon.png" alt="" />
+            <h3>お車でお越しの方</h3>
+            <p>黒川温泉を目的地として、現在地からの経路をご確認ください。山間部のため、冬季は道路状況にもご注意ください。</p>
+            <a href="https://www.google.com/maps/dir/?api=1&amp;destination=黒川温泉&amp;travelmode=driving" target="_blank" rel="noopener noreferrer">車の経路を確認する ↗</a>
+          </article>
+          <article>
+            <img src="images/train_icon.png" alt="" />
+            <h3>公共交通機関でお越しの方</h3>
+            <p>黒川温泉方面へのバスなどをご利用ください。運行状況や乗り換えは、ご出発前にご確認ください。</p>
+            <a href="https://www.google.com/maps/dir/?api=1&amp;destination=黒川温泉&amp;travelmode=transit" target="_blank" rel="noopener noreferrer">公共交通機関の経路を確認する ↗</a>
+          </article>
+        </div>
+      </section>
+      <!-- FAQ -->
+      <section class="booking-section booking-faq" id="faq">
+        <div class="container">
+          <div class="section-heading">
+            <p class="section-label">FAQ</p>
+            <h2>よくあるご質問</h2>
+            <p>ご旅行前のご確認に。</p>
+          </div>
+          <div class="faq-list">
+            <details><summary>宿泊予約はどこからできますか？</summary><p>上部の<a href="#booking">ご宿泊予約フォーム</a>で宿泊条件を選択できます。このサイトは模擬制作のため、実際の予約は行われません。</p></details>
+            <details><summary>何名まで宿泊できますか？</summary><p>花は最大2名、月は2〜4名、森は最大8名を想定しています。詳細は<a href="rooms.html">お部屋ページ</a>をご覧ください。</p></details>
+            <details><summary>専用露天風呂付きのお部屋はありますか？</summary><p>離れ客室「月」に専用露天風呂を設ける提案です。<a href="onsen.html#private-bath">温泉ページ</a>で紹介しています。</p></details>
+            <details><summary>お料理の内容を確認できますか？</summary><p><a href="dining.html#menu">季節のお品書き</a>をご覧ください。掲載内容は模擬サイトの提案メニューです。</p></details>
+            <details><summary>チェックイン・チェックアウトの時間は？</summary><p>具体的な時間は施設の運営情報に合わせて設定する想定です。実際の運用時には予約前にご確認いただけるよう案内します。</p></details>
+          </div>
+        </div>
+      </section>
+      <!-- NEWS -->
+      <section class="news" id="news">
+        <div class="news-inner">
+          <div class="news-heading">
+            <p class="section-label">NEWS &amp; JOURNAL</p>
+
+            <h2>花玄庵だより</h2>
+
+            <p class="news-copy">
+              四季の移ろいと、<br />
+              日々のお知らせ。
+            </p>
+
+            <a href="#news-list" class="btn-outline">
+              最新のお知らせ
+              <span>→</span>
+            </a>
+          </div>
+
+          <div class="news-list" id="news-list">
+            <article class="news-item">
+              <div class="news-meta">
+                <time datetime="2026-12-01">2026.12.01</time>
+                <span class="news-category">お知らせ</span>
+              </div>
+              <h3>館内リニューアルのお知らせ</h3><p class="journal-copy">花玄庵の新しい装いとともに、心やすらぐ旅をお届けします。</p>
+            </article>
+
+            <article class="news-item">
+              <div class="news-meta">
+                <time datetime="2026-11-20">2026.11.20</time>
+                <span class="news-category">季節の便り</span>
+              </div>
+              <h3>冬の黒川温泉で過ごすひととき</h3><p class="journal-copy">澄んだ空気と温かな湯。冬ならではの風景をお楽しみください。</p>
+            </article>
+
+            <article class="news-item">
+              <div class="news-meta">
+                <time datetime="2026-11-10">2026.11.10</time>
+                <span class="news-category">ブログ</span>
+              </div>
+              <h3>花玄庵からお届けする、季節の風景</h3><p class="journal-copy">四季折々の自然に囲まれた、花玄庵の日々の風景をご紹介します。</p>
+            </article>
+          </div>
+        </div>
+      </section>
+      <!-- INSTAGRAM -->
+      <section class="instagram" id="instagram">
+        <div class="container">
+          <div class="instagram-heading">
+            <img src="images/insta_icon.png" alt="" class="instagram-icon" />
+
+            <h2>Instagram</h2>
+
+            <p>花玄庵から、四季のひとこまを。</p>
+          </div>
+
+          <div class="instagram-list">
+            <img src="images/top_insta1.png" alt="季節のお料理" />
+
+            <img src="images/top_insta2.png" alt="紅葉に包まれた庭園" />
+
+            <img src="images/top_insta3.png" alt="花玄庵の館内" />
+
+            <img src="images/top_insta4.png" alt="自然を眺めながらのひととき" />
+          </div>
+
+          <p class="instagram-account">@kagenan_onsen</p>
+
+          <div class="section-button">
+            <a
+              href="https://www.instagram.com/"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="btn-outline instagram-button"
+            >
+              <img src="images/insta_icon.png" alt="" />
+
+              公式Instagramを見る
+
+              <span>→</span>
+            </a>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- FOOTER -->
+    <footer class="site-footer">
+      <div class="footer-inner">
+        <div class="footer-info">
+          <a href="index.html" class="footer-logo">
+            <img src="images/kagenan_logo_white.png" alt="花玄庵" />
+          </a>
+
+          <p>
+            〒869-2402<br />
+            熊本県阿蘇郡南小国町<br />
+            TEL 0123-45-6789
+          </p>
+        </div>
+
+        <div class="footer-menu">
+          <nav class="footer-nav">
+            <ul>
+              <li><a href="index.html">トップ</a></li>
+              <li><a href="rooms.html">お部屋</a></li>
+              <li><a href="onsen.html">温泉</a></li>
+              <li><a href="dining.html">お料理</a></li>
+              <li><a href="#access">アクセス</a></li>
+              <li><a href="#news">花玄庵だより</a></li>
+            </ul>
+          </nav>
+
+          <a
+            href="https://www.instagram.com/"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="footer-instagram"
+          >
+            Instagram
+            <span>→</span>
+          </a>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <small> &copy; 2026 KAGENAN. All Rights Reserved. </small>
+      </div>
+    </footer>
+  </body>
+</html>

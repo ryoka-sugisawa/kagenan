@@ -1,0 +1,195 @@
+@charset "UTF-8";
+
+/* HERO */
+.onsen-page .onsen-hero {
+  height: 700px;
+  min-height: 0;
+  position: relative;
+  overflow: hidden;
+}
+.onsen-hero .hero-content {
+  width: 100%;
+  padding: 0 20px;
+}
+.onsen-hero .hero-subtitle {
+  font-family: var(--font-en);
+  font-size: 18px;
+  letter-spacing: .3em;
+  margin-bottom: 20px;
+}
+.onsen-hero .hero-content h1 {
+  font-size: 48px;
+  font-weight: 400;
+  letter-spacing: .2em;
+  margin: 0;
+}
+.onsen-hero .hero-dots { bottom: 130px; }
+.onsen-hero .scroll-guide { bottom: 30px; }
+.onsen-page .site-header:not(.menu-open) { background: transparent; }
+
+/* BREADCRUMB */
+.onsen-page .breadcrumb {
+  width: 90%;
+  max-width: 1440px;
+  margin: 0 auto;
+  padding: 35px 0;
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  font-size: 13px;
+  letter-spacing: .15em;
+  color: #81775e;
+}
+.onsen-page .breadcrumb a:hover { text-decoration: underline; }
+
+/* 温泉ページ 共通 */
+.bath-section {
+  padding: 80px 0;
+  color: var(--green);
+  scroll-margin-top: 20px;
+}
+.bath-section .section-heading { margin-bottom: 40px; }
+.bath-section .section-label {
+  font-family: var(--font-en);
+  color: var(--gold);
+  letter-spacing: .25em;
+}
+.bath-section h2,
+.bath-section h3 {
+  font-weight: 400;
+  letter-spacing: .12em;
+  line-height: 1.7;
+}
+.bath-section h2 { font-size: 32px; }
+.bath-section h3 { font-size: 23px; }
+.bath-section p { line-height: 2.15; }
+.bath-photo { overflow: hidden; }
+.bath-photo img,
+.bath-gallery img {
+  display: block;
+  width: 100%;
+  object-fit: cover;
+  transition: filter .5s ease;
+}
+.bath-gallery {
+  display: grid;
+  gap: 25px;
+}
+
+/* コンセプト */
+.onsen-concept { padding-top: 35px; }
+.bath-section .section-heading .bath-intro-copy {
+  margin-top: 28px;
+  font-size: 16px;
+  line-height: 2.2;
+}
+.bath-concept-gallery { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+.bath-concept-gallery img { aspect-ratio: 4 / 5; }
+
+/* 露天風呂 */
+.bath-open { background: var(--beige); }
+.bath-open-main img { aspect-ratio: 1.9 / 1; }
+.bath-open-detail {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  align-items: center;
+  gap: 60px;
+  margin-top: 55px;
+}
+.bath-open-detail img { aspect-ratio: 4 / 3; }
+.bath-copy h3 { margin-bottom: 24px; }
+.bath-copy p:not(.section-label) { font-size: 16px; }
+
+/* 内湯 */
+.bath-indoor { background: var(--ivory); }
+.bath-indoor-main {
+  display: grid;
+  grid-template-columns: 1.75fr 1fr;
+  gap: 50px;
+  align-items: center;
+}
+.bath-indoor-main img { aspect-ratio: 3 / 2; }
+.bath-indoor .bath-copy .section-label {
+  text-align: left;
+  margin-bottom: 14px;
+}
+.bath-indoor .bath-copy h2 {
+  padding-bottom: 18px;
+  margin-bottom: 22px;
+  border-bottom: 1px solid var(--gold);
+  font-size: 28px;
+}
+.bath-indoor-gallery {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  margin-top: 30px;
+}
+.bath-indoor-gallery img { aspect-ratio: 3 / 2; }
+
+/* 専用露天風呂 */
+.bath-private {
+  background: var(--green);
+  color: var(--ivory);
+}
+.bath-private .section-label { color: #d3b991; }
+.bath-private-photo img { aspect-ratio: 5 / 3; }
+.bath-private-copy {
+  text-align: center;
+  padding-top: 45px;
+}
+.bath-private-copy p { margin: 20px 0 30px; }
+.bath-private-copy .btn-outline {
+  color: var(--ivory);
+  border-color: var(--ivory);
+}
+.bath-private-copy .btn-outline:hover {
+  background: var(--ivory);
+  color: var(--green);
+}
+
+@media (hover: hover) {
+  .bath-photo img:hover,
+  .bath-gallery img:hover { filter: brightness(1.07); }
+}
+
+/* スマホ対応 */
+@media screen and (max-width: 768px) {
+  .onsen-page .onsen-hero {
+    height: 65svh;
+    min-height: 400px;
+  }
+  .onsen-hero .hero-content h1 { font-size: 32px; }
+  .onsen-hero .hero-subtitle { font-size: 14px; margin-bottom: 15px; }
+  .onsen-hero .hero-dots { bottom: 90px; }
+  .onsen-hero .scroll-guide { bottom: 20px; }
+  .onsen-page .breadcrumb { width: 88%; padding: 20px 0; font-size: 11px; }
+  .bath-section { padding: 45px 0; }
+  .onsen-concept { padding-top: 20px; }
+  .bath-section .section-heading { margin-bottom: 25px; }
+  .bath-section h2 { font-size: 22px; letter-spacing: .08em; }
+  .bath-section h3 { font-size: 19px; letter-spacing: .06em; }
+  .bath-section .section-heading .bath-intro-copy {
+    font-size: 13px;
+    line-height: 2.1;
+    margin-top: 18px;
+  }
+  .bath-gallery { gap: 8px; }
+  .bath-concept-gallery img { aspect-ratio: 3 / 4; }
+  .bath-open-main img { aspect-ratio: 4 / 3; }
+  .bath-open-detail, .bath-indoor-main {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 25px;
+  }
+  .bath-open-detail { margin-top: 30px; }
+  .bath-copy h3 { margin-bottom: 15px; }
+  .bath-copy p:not(.section-label) { font-size: 14px; line-height: 2; }
+  .bath-indoor .bath-copy h2 { font-size: 22px; }
+  .bath-indoor-gallery { margin-top: 25px; }
+  .bath-private-photo img { aspect-ratio: 4 / 3; }
+  .bath-private-copy { padding-top: 25px; }
+  .bath-private-copy p { font-size: 13px; margin: 15px 0 25px; }
+  .bath-private-copy .btn-outline { max-width: 100%; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .onsen-page .fade-in { opacity: 1; transform: none; transition: none; }
+  .bath-photo img, .bath-gallery img { transition: none; }
+}

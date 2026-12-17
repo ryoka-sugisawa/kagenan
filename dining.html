@@ -1,0 +1,344 @@
+<!DOCTYPE html>
+<html lang="ja">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="花玄庵で味わう四季のおもてなし。阿蘇の恵みを感じる会席料理と心ほどける食のひととき。"
+    />
+
+    <title>お料理 | 花玄庵 KAGENAN</title>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600&family=Noto+Serif+JP:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="style.css" />
+    <link rel="stylesheet" href="dining.css" />
+
+    <!-- JavaScript -->
+    <script src="script.js" defer></script>
+    <script>
+      document.addEventListener("DOMContentLoaded", () => {
+        if (!("IntersectionObserver" in window) ||
+            window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
+        const observer = new IntersectionObserver((entries) => {
+          entries.forEach((entry) => {
+            if (entry.isIntersecting) {
+              entry.target.classList.add("is-visible");
+              observer.unobserve(entry.target);
+            }
+          });
+        }, { threshold: 0.1 });
+        document.querySelectorAll(".dining-picture, .dining-text, .menu-course").forEach((element) => {
+          element.classList.add("fade-in");
+          observer.observe(element);
+        });
+      });
+    </script>
+  </head>
+
+  <body class="dining-page">
+    <!-- HEADER -->
+    <header class="site-header">
+      <a href="index.html" class="header-logo">
+        <img src="images/kagenan_logo_white.png" alt="花玄庵" />
+      </a>
+
+      <nav class="global-nav" id="global-nav">
+        <ul>
+          <li><a href="index.html">トップ</a></li>
+          <li><a href="rooms.html">お部屋</a></li>
+          <li><a href="onsen.html">温泉</a></li>
+          <li><a href="dining.html" aria-current="page">お料理</a></li>
+          <li><a href="reservation.html">アクセス</a></li>
+        </ul>
+      </nav>
+
+      <a href="reservation.html" class="header-reservation">
+        ご宿泊予約
+        <span>RESERVATION</span>
+      </a>
+
+      <button
+        class="hamburger"
+        type="button"
+        aria-label="メニューを開く"
+        aria-expanded="false"
+        aria-controls="global-nav"
+      >
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </header>
+
+    <main>
+      <!-- HERO -->
+      <section class="hero dining-hero">
+        <div class="hero-slider">
+          <img src="images/dining_hero.jpg" class="hero-slide active" alt="季節の会席料理" />
+          <img src="images/dining_beef.jpg" class="hero-slide dining-hero-detail" alt="趣のある器に盛り付けた料理" />
+        </div>
+        <div class="hero-content">
+          <p class="hero-subtitle">DINING</p>
+          <h1>お料理</h1>
+        </div>
+        <div class="hero-dots">
+          <button class="hero-dot active" type="button" aria-label="写真1"></button>
+          <button class="hero-dot" type="button" aria-label="写真2"></button>
+        </div>
+        <a href="#dining-concept" class="scroll-guide">SCROLL</a>
+      </section>
+
+      <!-- パンくずリスト -->
+      <nav class="breadcrumb" aria-label="パンくずリスト">
+        <a href="index.html">TOP</a>
+        <span>/</span>
+        <span aria-current="page">お料理</span>
+      </nav>
+
+      <!-- CONCEPT -->
+      <section class="dining-section dining-concept" id="dining-concept">
+        <div class="container">
+          <div class="section-heading">
+            <p class="section-label">CONCEPT</p>
+            <h2>旬を味わう、四季のおもてなし。</h2>
+            <p class="dining-intro-copy">
+              阿蘇の豊かな自然が育む、季節の恵み。<br />
+              素材の味わいを大切に、一皿一皿に心を込めて。<br />
+              大切な人と囲む食卓に、<br />
+              心満たされるひとときをお届けします。
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <!-- KAISEKI -->
+      <section class="dining-section dining-kaiseki" id="kaiseki">
+        <div class="container">
+          <div class="dining-feature">
+            <div class="dining-picture">
+              <img src="images/dining_hero.jpg" alt="季節の会席料理のイメージ" loading="lazy" />
+            </div>
+            <div class="dining-text">
+              <p class="section-label">KAISEKI</p>
+              <h2>季節を映す、会席料理。</h2>
+              <p>前菜から甘味まで、旬の食材が織りなす一皿一皿。大切な人と、四季折々の味わいをゆっくりとお楽しみください。</p>
+              <a href="#menu" class="btn-outline">お品書きを見る <span>↓</span></a>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- MENU -->
+      <section class="dining-section dining-menu" id="menu">
+        <div class="container">
+          <div class="section-heading">
+            <p class="section-label">SEASONAL MENU</p>
+            <h2>季節のお品書き</h2>
+            <p>阿蘇の恵みを、一皿一皿に。</p>
+          </div>
+          <div class="menu-grid">
+            <article class="menu-course">
+              <div class="menu-photo">
+                <img src="images/dining_appetizer.jpg" alt="季節の八寸・山菜の小鉢" loading="lazy" />
+              </div>
+              <div class="menu-course-info">
+                <p class="menu-course-label">01 — APPETIZER</p>
+                <p class="menu-category">前菜</p>
+                <h3>季節の八寸・山菜の小鉢</h3>
+                <p>山の恵みを少しずつ。季節の彩りを盛り合わせた、旅の始まりを飾る一皿。</p>
+              </div>
+            </article>
+            <article class="menu-course">
+              <div class="menu-photo">
+                <img src="images/dining_sashimi.jpg" alt="鮮魚のお造り三種盛り" loading="lazy" />
+              </div>
+              <div class="menu-course-info">
+                <p class="menu-course-label">02 — SASHIMI</p>
+                <p class="menu-category">お造り</p>
+                <h3>鮮魚のお造り三種盛り</h3>
+                <p>鮮魚を丁寧に仕立て、素材そのものの味わいをお楽しみいただきます。</p>
+              </div>
+            </article>
+            <article class="menu-course">
+              <div class="menu-photo">
+                <img src="images/dining_grilled.jpg" alt="山女魚の塩焼き" loading="lazy" />
+              </div>
+              <div class="menu-course-info">
+                <p class="menu-course-label">03 — GRILLED FISH</p>
+                <p class="menu-category">焼き物</p>
+                <h3>山女魚の塩焼き</h3>
+                <p>香ばしく焼き上げた山女魚。ふっくらとした身と、素朴な風味をお楽しみください。</p>
+              </div>
+            </article>
+            <article class="menu-course">
+              <div class="menu-photo">
+                <img src="images/dining_beef.jpg" alt="熊本県産あか牛のステーキ" loading="lazy" />
+              </div>
+              <div class="menu-course-info">
+                <p class="menu-course-label">04 — MAIN COURSE</p>
+                <p class="menu-category">主菜</p>
+                <h3>熊本県産あか牛のステーキ</h3>
+                <p>赤身の旨みを引き立てる焼き加減。季節の野菜を添え、阿蘇の味わいを一皿に。</p>
+              </div>
+            </article>
+            <article class="menu-course">
+              <div class="menu-photo">
+                <img src="images/dining_rice.jpg" alt="季節の炊き込みご飯" loading="lazy" />
+              </div>
+              <div class="menu-course-info">
+                <p class="menu-course-label">05 — RICE & SOUP</p>
+                <p class="menu-category">お食事</p>
+                <h3>季節の炊き込みご飯</h3>
+                <p>香り豊かな炊き込みご飯に、味噌汁と香の物を添えて。</p>
+              </div>
+            </article>
+            <article class="menu-course">
+              <div class="menu-photo">
+                <img src="images/dining_dessert.jpg" alt="季節の和菓子とお抹茶" loading="lazy" />
+              </div>
+              <div class="menu-course-info">
+                <p class="menu-course-label">06 — DESSERT</p>
+                <p class="menu-category">甘味</p>
+                <h3>季節の和菓子とお抹茶</h3>
+                <p>繊細な甘さの和菓子とお抹茶で、ゆったりと食事の余韻を。</p>
+              </div>
+            </article>
+          </div>
+          <p class="menu-notice">※掲載のお品書き・写真は模擬制作のイメージです。料理内容は季節や仕入れ状況により変更となる想定です。</p>
+        </div>
+      </section>
+
+      <!-- DINING EXPERIENCE -->
+      <section class="dining-section dining-occasion">
+        <div class="container">
+          <div class="section-heading">
+            <p class="section-label">DINING EXPERIENCE</p>
+            <h2>大切な人と、心満たされる食卓。</h2>
+            <p class="dining-intro-copy">旅の思い出に残る、ゆったりとした時間。<br />花玄庵で、季節の美味をお楽しみください。</p>
+            <a href="reservation.html" class="btn-outline">ご宿泊予約 <span>→</span></a>
+          </div>
+        </div>
+      </section>
+
+      <!-- INSTAGRAM -->
+      <section class="instagram" id="instagram">
+        <div class="container">
+          <div class="instagram-heading">
+            <img src="images/insta_icon.png" alt="" class="instagram-icon" />
+
+            <h2>Instagram</h2>
+            <p>花玄庵から、四季のひとこまを。</p>
+          </div>
+
+          <div class="instagram-list">
+            <img src="images/top_insta1.png" alt="季節のお料理" />
+            <img src="images/top_insta2.png" alt="紅葉に包まれた庭園" />
+            <img src="images/top_insta3.png" alt="花玄庵の館内" />
+            <img src="images/top_insta4.png" alt="自然を眺めながらのひととき" />
+          </div>
+
+          <p class="instagram-account">@kagenan_onsen</p>
+
+          <div class="section-button">
+            <a
+              href="https://www.instagram.com/"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="btn-outline instagram-button"
+            >
+              <img src="images/insta_icon.png" alt="" />
+
+              公式Instagramを見る
+
+              <span>→</span>
+            </a>
+          </div>
+        </div>
+      </section>
+
+      <!-- RESERVATION -->
+      <section class="reservation" id="reservation">
+        <div class="reservation-image">
+          <img src="images/reservation.png" alt="夕暮れの花玄庵" />
+        </div>
+
+        <div class="reservation-content">
+          <p class="section-label">RESERVATION</p>
+
+          <h2>心ほどける旅を、花玄庵で。</h2>
+
+          <p class="reservation-copy">
+            大切な人と過ごす、かけがえのないひとときを。
+          </p>
+
+          <a href="reservation.html" class="btn-reservation">
+            <img src="images/calender_icon.png" alt="" />
+
+            空室検索・ご宿泊予約
+
+            <span>→</span>
+          </a>
+
+          <div class="reservation-tel">
+            <p>お電話でのご予約・お問い合わせ</p>
+            <p class="tel-number">TEL 0123-45-6789</p>
+            <p>受付時間 9:00〜18:00</p>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- FOOTER -->
+    <footer class="site-footer">
+      <div class="footer-inner">
+        <div class="footer-info">
+          <a href="index.html" class="footer-logo">
+            <img src="images/kagenan_logo_white.png" alt="花玄庵" />
+          </a>
+
+          <p>
+            〒869-2402<br />
+            熊本県阿蘇郡南小国町<br />
+            TEL 0123-45-6789
+          </p>
+        </div>
+
+        <div class="footer-menu">
+          <nav class="footer-nav">
+            <ul>
+              <li><a href="index.html">トップ</a></li>
+              <li><a href="rooms.html">お部屋</a></li>
+              <li><a href="onsen.html">温泉</a></li>
+              <li><a href="dining.html" aria-current="page">お料理</a></li>
+              <li><a href="reservation.html">アクセス</a></li>
+              <li><a href="index.html#news">花玄庵だより</a></li>
+            </ul>
+          </nav>
+
+          <a
+            href="https://www.instagram.com/"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="footer-instagram"
+          >
+            Instagram
+            <span>→</span>
+          </a>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <small>&copy; 2026 KAGENAN. All Rights Reserved.</small>
+      </div>
+    </footer>
+  </body>
+</html>

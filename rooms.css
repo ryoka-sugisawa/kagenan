@@ -1,0 +1,463 @@
+/* =========================
+   ROOMS HERO
+========================= */
+
+.rooms-hero {
+  height: 700px;
+  min-height: 0;
+  position: relative;
+  overflow: hidden;
+}
+
+.rooms-hero .hero-slide {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+}
+
+.rooms-hero .hero-content {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  width: 100%;
+  text-align: center;
+  color: #fff;
+  padding: 0 20px;
+}
+
+.rooms-hero .hero-subtitle {
+  font-family: "Cormorant Garamond", serif;
+  font-size: 18px;
+  letter-spacing: 0.3em;
+  margin-bottom: 20px;
+}
+
+.rooms-hero h1 {
+  font-size: 48px;
+  font-weight: 400;
+  letter-spacing: 0.2em;
+  line-height: 1.5;
+  margin: 0;
+}
+
+.rooms-hero .hero-dots {
+  bottom: 100px;
+}
+
+.rooms-hero .scroll-guide {
+  bottom: 30px;
+}
+
+/* =========================
+   ROOMS HEADER
+========================= */
+
+.rooms-page .site-header:not(.menu-open) {
+  background: transparent;
+}
+.rooms-hero .hero-dots {
+  bottom: 130px;
+}
+/* =========================
+   BREADCRUMB
+========================= */
+
+.breadcrumb {
+  width: 90%;
+  margin: 0 auto;
+  padding: 35px 0;
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  font-size: 13px;
+  letter-spacing: 0.15em;
+  color: #81775e;
+}
+
+.breadcrumb a {
+  color: inherit;
+  text-decoration: none;
+}
+
+.breadcrumb a:hover {
+  text-decoration: underline;
+}
+
+/* =========================
+     ROOM INTRO
+  ========================= */
+
+.room-intro {
+  padding: 35px 0 60px;
+}
+
+.room-intro-heading {
+  text-align: center;
+  color: #414a3c;
+  margin-bottom: 40px;
+}
+
+.room-intro-heading h2 {
+  font-size: 32px;
+  font-weight: 400;
+  letter-spacing: 0.15em;
+  margin-bottom: 20px;
+}
+
+.room-intro-heading p {
+  font-size: 16px;
+  letter-spacing: 0.1em;
+  line-height: 2.2;
+}
+
+/* 客室アンカーリンク */
+
+.room-anchor {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 25px;
+}
+
+.room-anchor a {
+  display: block;
+  border: 1px solid #414a3c;
+  padding: 25px 10px;
+  text-align: center;
+  text-decoration: none;
+  color: #414a3c;
+  transition: 0.3s ease;
+}
+
+.room-anchor h3 {
+  font-size: 28px;
+  font-weight: 400;
+  letter-spacing: 0.15em;
+  margin-bottom: 10px;
+}
+
+.room-anchor h3 span {
+  font-family: "Cormorant Garamond", serif;
+}
+
+.room-anchor p {
+  font-size: 14px;
+  letter-spacing: 0.15em;
+}
+
+.room-anchor a:hover {
+  background-color: #414a3c;
+  color: #fff;
+}
+/* =========================
+   ROOM DETAIL
+========================= */
+
+.room-detail {
+  padding: 60px 0 80px;
+  scroll-margin-top: 30px;
+}
+
+.room-detail-main {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  align-items: center;
+  gap: 70px;
+}
+
+/* メイン写真 */
+
+.room-detail-image img {
+  display: block;
+  width: 100%;
+  aspect-ratio: 4 / 3;
+  object-fit: cover;
+}
+
+/* 客室紹介テキスト */
+
+.room-detail-content {
+  color: #414a3c;
+}
+
+.room-detail-content .section-label {
+  margin-bottom: 20px;
+}
+
+.room-detail-content h2 {
+  font-size: 36px;
+  font-weight: 400;
+  letter-spacing: 0.15em;
+  margin-bottom: 10px;
+}
+
+.room-detail-content h2 span {
+  font-family: "Cormorant Garamond", serif;
+  font-size: 30px;
+}
+
+.room-category {
+  font-size: 15px;
+  letter-spacing: 0.15em;
+  padding-bottom: 20px;
+  margin-bottom: 25px;
+  border-bottom: 1px solid #a19070;
+}
+
+.room-detail-content h3 {
+  font-size: 22px;
+  font-weight: 400;
+  letter-spacing: 0.1em;
+  line-height: 1.8;
+  margin-bottom: 20px;
+}
+
+.room-detail-description {
+  font-size: 16px;
+  line-height: 2.2;
+  letter-spacing: 0.08em;
+  margin-bottom: 20px;
+}
+
+.room-capacity {
+  font-size: 15px;
+  margin-bottom: 25px;
+}
+
+/* サブ写真 */
+
+.room-gallery {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 25px;
+  margin-top: 30px;
+  overflow: hidden;
+}
+
+.room-gallery img {
+  display: block;
+  width: 100%;
+  aspect-ratio: 4 / 3;
+  object-fit: cover;
+}
+/* =========================
+   ROOM DETAIL ADJUSTMENT
+========================= */
+
+.room-detail-content .section-label {
+  text-align: left;
+}
+
+/* 偶数番目の客室 */
+
+.room-reverse {
+  background-color: #f8f7f3;
+}
+
+.room-reverse .room-detail-image {
+  grid-column: 2;
+  grid-row: 1;
+}
+
+.room-reverse .room-detail-content {
+  grid-column: 1;
+  grid-row: 1;
+}
+html {
+  scroll-behavior: smooth;
+}
+/* =========================
+   ROOM IMAGE ANIMATION
+========================= */
+
+.room-detail-image {
+  overflow: hidden;
+}
+
+.room-detail-image img,
+.room-gallery img {
+  transition: filter 0.6s ease;
+}
+
+@media (hover: hover) {
+  .room-detail-image img:hover,
+  .room-gallery img:hover {
+    filter: brightness(1.1);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  .rooms-page .fade-in {
+    opacity: 1;
+    transform: none;
+    transition: none;
+  }
+}
+/* =========================
+   RESPONSIVE
+========================= */
+
+@media screen and (max-width: 768px) {
+  /* メインビジュアル */
+
+  .rooms-hero {
+    height: 65vh;
+    min-height: 400px;
+  }
+
+  .rooms-hero h1 {
+    font-size: 32px;
+  }
+
+  .rooms-hero .hero-subtitle {
+    font-size: 14px;
+    margin-bottom: 15px;
+  }
+
+  .rooms-hero .hero-dots {
+    bottom: 90px;
+  }
+
+  .rooms-hero .scroll-guide {
+    bottom: 20px;
+  }
+
+  /* パンくずリスト */
+
+  .breadcrumb {
+    padding: 20px 0;
+    font-size: 11px;
+  }
+
+  /* 客室紹介 */
+
+  .room-intro {
+    padding: 25px 0 30px;
+  }
+
+  .room-intro-heading {
+    margin-bottom: 25px;
+  }
+
+  .room-intro-heading h2 {
+    font-size: 22px;
+    line-height: 1.8;
+  }
+
+  .room-intro-heading p {
+    font-size: 13px;
+    line-height: 2;
+  }
+
+  .room-intro-heading br {
+    display: none;
+  }
+
+  /* 客室アンカーリンク */
+
+  .room-anchor {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 8px;
+  }
+
+  .room-anchor a {
+    padding: 15px 4px;
+  }
+
+  .room-anchor h3 {
+    font-size: 20px;
+    letter-spacing: 0.05em;
+    margin-bottom: 5px;
+  }
+
+  .room-anchor h3 span {
+    display: block;
+    font-size: 13px;
+  }
+
+  .room-anchor p {
+    font-size: 10px;
+    letter-spacing: 0;
+  }
+
+  /* 客室詳細 */
+
+  .room-detail {
+    padding: 35px 0 45px;
+  }
+
+  .room-detail-main {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 25px;
+  }
+
+  .room-detail-image img {
+    aspect-ratio: 4 / 3;
+  }
+
+  .room-detail-content h2 {
+    font-size: 28px;
+  }
+
+  .room-detail-content h2 span {
+    font-size: 24px;
+  }
+
+  .room-detail-content h3 {
+    font-size: 19px;
+  }
+
+  .room-detail-description {
+    font-size: 14px;
+    line-height: 2;
+  }
+
+  .room-capacity {
+    font-size: 13px;
+  }
+
+  .room-detail-content .btn-outline {
+    width: 100%;
+    min-width: 0;
+    box-sizing: border-box;
+    justify-content: center;
+  }
+
+  /* 月の並び順を修正 */
+
+  .room-reverse .room-detail-image {
+    grid-column: 1;
+    grid-row: 1;
+  }
+
+  .room-reverse .room-detail-content {
+    grid-column: 1;
+    grid-row: 2;
+  }
+
+  /* サブ写真 */
+
+  .room-gallery {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 8px;
+    margin-top: 25px;
+  }
+
+  .room-gallery img {
+    aspect-ratio: 1 / 1;
+  }
+}
+@media screen and (max-width: 768px) {
+  .room-intro {
+    padding-bottom: 15px;
+  }
+
+  #hana {
+    padding-top: 25px;
+  }
+}

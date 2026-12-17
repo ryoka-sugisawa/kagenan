@@ -1,0 +1,362 @@
+@charset "UTF-8";
+
+/* HERO */
+.dining-page .dining-hero {
+  height: 700px;
+  min-height: 0;
+  position: relative;
+  overflow: hidden;
+}
+.dining-hero::after {
+  background-color: rgba(0, 0, 0, 0.28);
+}
+.dining-hero .hero-slide {
+  object-fit: cover;
+  object-position: center;
+}
+.dining-hero .hero-content {
+  width: 100%;
+  padding: 0 20px;
+}
+.dining-hero .hero-subtitle {
+  font-family: var(--font-en);
+  font-size: 18px;
+  letter-spacing: 0.3em;
+  margin-bottom: 20px;
+}
+.dining-hero .hero-content h1 {
+  font-size: 48px;
+  font-weight: 400;
+  letter-spacing: 0.2em;
+  margin: 0;
+}
+.dining-hero .hero-dots {
+  bottom: 130px;
+}
+.dining-hero .scroll-guide {
+  bottom: 30px;
+}
+.dining-page .site-header:not(.menu-open) {
+  background: transparent;
+}
+
+/* BREADCRUMB */
+.dining-page .breadcrumb {
+  width: 90%;
+  max-width: 1440px;
+  margin: 0 auto;
+  padding: 35px 0;
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  font-size: 13px;
+  letter-spacing: 0.15em;
+  color: #81775e;
+}
+.dining-page .breadcrumb a:hover {
+  text-decoration: underline;
+}
+
+/* 共通 */
+.dining-section {
+  padding: 80px 0;
+  color: var(--green);
+  scroll-margin-top: 20px;
+}
+.dining-section h2 {
+  font-size: 32px;
+  letter-spacing: 0.12em;
+  line-height: 1.7;
+  font-weight: 400;
+}
+.dining-section .section-label {
+  font-family: var(--font-en);
+  letter-spacing: 0.25em;
+}
+.dining-section .section-heading {
+  margin-bottom: 40px;
+}
+.dining-section .section-heading .dining-intro-copy {
+  font-size: 16px;
+  line-height: 2.2;
+  margin-top: 24px;
+}
+.dining-picture {
+  overflow: hidden;
+}
+.dining-picture img {
+  display: block;
+  width: 100%;
+  object-fit: cover;
+  transition: filter 0.5s ease;
+}
+.dining-feature {
+  display: grid;
+  grid-template-columns: 1.15fr 1fr;
+  gap: 70px;
+  align-items: center;
+}
+.dining-text .section-label {
+  text-align: left;
+  margin-bottom: 18px;
+}
+.dining-text h2 {
+  margin-bottom: 24px;
+}
+.dining-text p:not(.section-label) {
+  font-size: 16px;
+  line-height: 2.2;
+}
+.dining-text .dining-note {
+  font-size: 12px !important;
+  margin-top: 24px;
+  color: #736953;
+}
+.dining-text .btn-outline {
+  margin-top: 26px;
+}
+
+/* コンセプト */
+.dining-concept {
+  padding: 35px 0 70px;
+}
+.dining-concept .section-heading {
+  margin-bottom: 0;
+}
+
+/* 会席料理 */
+.dining-kaiseki {
+  background: var(--beige);
+}
+.dining-kaiseki .dining-picture img {
+  aspect-ratio: 5 / 4;
+}
+
+@media (hover: hover) {
+  .dining-picture img:hover {
+    filter: brightness(1.07);
+  }
+}
+
+/* スマホ版 */
+@media screen and (max-width: 768px) {
+  .dining-page .dining-hero {
+    height: 65svh;
+    min-height: 400px;
+  }
+  .dining-hero .hero-content h1 {
+    font-size: 32px;
+  }
+  .dining-hero .hero-subtitle {
+    font-size: 14px;
+    margin-bottom: 15px;
+  }
+  .dining-hero .hero-dots {
+    bottom: 90px;
+  }
+  .dining-hero .scroll-guide {
+    bottom: 20px;
+  }
+  .dining-page .breadcrumb {
+    width: 88%;
+    padding: 20px 0;
+    font-size: 11px;
+  }
+  .dining-section {
+    padding: 45px 0;
+  }
+  .dining-concept {
+    padding: 20px 0 40px;
+  }
+  .dining-section .section-heading {
+    margin-bottom: 25px;
+  }
+  .dining-concept .section-heading {
+    margin-bottom: 0;
+  }
+  .dining-section h2 {
+    font-size: 22px;
+    letter-spacing: 0.08em;
+  }
+  .dining-section .section-heading .dining-intro-copy {
+    font-size: 13px;
+    line-height: 2.1;
+    margin-top: 18px;
+  }
+  .dining-intro-copy br {
+    display: none;
+  }
+  .dining-feature {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 25px;
+  }
+  .dining-text .section-label {
+    margin-bottom: 12px;
+  }
+  .dining-text h2 {
+    margin-bottom: 15px;
+  }
+  .dining-text p:not(.section-label) {
+    font-size: 14px;
+    line-height: 2;
+  }
+  .dining-text .dining-note {
+    margin-top: 15px;
+  }
+  .dining-text .btn-outline {
+    max-width: 100%;
+    width: 100%;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .dining-page .fade-in {
+    opacity: 1;
+    transform: none;
+    transition: none;
+  }
+  .dining-picture img {
+    transition: none;
+  }
+}
+
+/* 季節のお品書き */
+.dining-menu {
+  background: var(--ivory);
+}
+.menu-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 50px 28px;
+}
+.menu-course {
+  min-width: 0;
+}
+.menu-photo {
+  overflow: hidden;
+}
+.menu-photo img {
+  display: block;
+  width: 100%;
+  aspect-ratio: 4 / 3;
+  object-fit: cover;
+  transition: transform 0.55s ease;
+}
+.menu-course-info {
+  padding: 20px 0 24px;
+  border-bottom: 1px solid var(--gold);
+}
+.menu-course-info .menu-course-label {
+  color: var(--gold);
+  font-family: var(--font-en);
+  letter-spacing: 0.2em;
+  font-size: 14px;
+  margin-bottom: 12px;
+}
+.menu-course-info .menu-category {
+  color: var(--gold);
+  font-size: 13px;
+  letter-spacing: 0.18em;
+}
+.menu-course-info h3 {
+  font-size: 21px;
+  font-weight: 400;
+  letter-spacing: 0.06em;
+  line-height: 1.65;
+  margin: 8px 0 14px;
+}
+.menu-course-info p:last-child {
+  font-size: 14px;
+  line-height: 2;
+}
+.menu-notice {
+  text-align: center;
+  font-size: 12px;
+  line-height: 1.9;
+  margin-top: 40px;
+  color: #736953;
+}
+.dining-occasion {
+  background: var(--green);
+  color: var(--ivory);
+}
+.dining-occasion .section-label {
+  color: #d3b991;
+}
+.dining-occasion .section-heading {
+  margin: 0;
+}
+.dining-occasion .btn-outline {
+  margin-top: 28px;
+  color: var(--ivory);
+  border-color: var(--ivory);
+}
+.dining-occasion .btn-outline:hover {
+  background: var(--ivory);
+  color: var(--green);
+}
+@media (hover: hover) {
+  .menu-photo img:hover {
+    transform: scale(1.04);
+  }
+}
+@media (max-width: 768px) {
+  .menu-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 28px 12px;
+  }
+  .menu-course-info {
+    padding: 12px 0 15px;
+  }
+  .menu-course-info .menu-course-label {
+    font-size: 10px;
+    letter-spacing: 0.12em;
+    margin-bottom: 8px;
+  }
+  .menu-course-info .menu-category {
+    font-size: 11px;
+  }
+  .menu-course-info h3 {
+    font-size: 16px;
+    line-height: 1.6;
+    margin: 5px 0 9px;
+  }
+  .menu-course-info p:last-child {
+    font-size: 12px;
+    line-height: 1.85;
+  }
+  .menu-notice {
+    margin-top: 25px;
+    text-align: left;
+    font-size: 11px;
+  }
+  .dining-occasion .btn-outline {
+    width: 100%;
+    max-width: 320px;
+  }
+}
+@media (max-width: 350px) {
+  .menu-grid {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .menu-photo img {
+    transition: none;
+    transform: none;
+  }
+}
+/* 予約ボタンの色修正 */
+
+.dining-occasion .btn-outline {
+  color: #fff;
+  border-color: #fff;
+}
+
+.dining-occasion .btn-outline::before {
+  background-color: var(--ivory);
+}
+
+.dining-occasion .btn-outline:hover {
+  background-color: transparent;
+  color: var(--green);
+}
