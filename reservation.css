@@ -377,14 +377,21 @@
   }
 }
 
+/* スマホの日付入力欄修正 */
 @media screen and (max-width: 768px) {
   input[type="date"] {
     display: block;
-    width: 100%;
-    max-width: 100%;
-    min-width: 0;
-    box-sizing: border-box;
+    width: 100% !important;
+    min-width: 0 !important;
+    max-width: 100% !important;
+    box-sizing: border-box !important;
+    padding: 16px 12px !important;
+    margin: 0;
     -webkit-appearance: none;
     appearance: none;
+  }
+
+  input[type="date"]::-webkit-date-and-time-value {
+    text-align: left;
   }
 }
